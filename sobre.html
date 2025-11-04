@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Vsion IA — Soluções de Inteligência Artificial para negócios." />
+  <title>Sobre — Vsion IA</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Página inicial Vsion IA">
+        <img src="imagens/logo.svg" alt="Logo Vsion IA" width="128" height="32" />
+      </a>
+      <nav class="site-nav" role="navigation" aria-label="Menu principal">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+        <ul id="menu" class="menu">
+          <li><a href="index.html" >Home</a></li>
+          <li><a href="sobre.html" aria-current="page">Sobre</a></li>
+          <li><a href="servicos.html" >Serviços</a></li>
+          <li><a href="contato.html" >Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="conteudo" class="site-main" tabindex="-1">
+<section class="page-hero">
+  <div class="container">
+    <h1>Sobre a Vsion IA</h1>
+    <p>Somos uma equipe multidisciplinar especializada em transformar dados em decisões.</p>
+  </div>
+</section>
+
+<section class="container grid-2 about">
+  <div>
+    <h2>Nosso propósito</h2>
+    <p>Apoiar empresas na jornada de IA com soluções responsáveis, mensuráveis e seguras.</p>
+    <ul>
+      <li>Transparência algorítmica</li>
+      <li>Privacidade por padrão</li>
+      <li>Foco em ROI</li>
+    </ul>
+  </div>
+  <figure>
+    <img src="imagens/team.svg" alt="Equipe colaborando em frente a um quadro de ideias" width="520" height="340" />
+    <figcaption>Equipe Vsion IA</figcaption>
+  </figure>
+</section>
+  </main>
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p>© <span id="ano"></span> Vsion IA — Inteligência Artificial aplicada a negócios.</p>
+      <nav aria-label="Rodapé">
+        <ul class="footer-links">
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="servicos.html">Serviços</a></li>
+          <li><a href="contato.html">Contato</a></li>
+          <li><a href="index.html#faq">FAQ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+  <script>
+    // Atualiza ano automaticamente
+    document.getElementById('ano').textContent = new Date().getFullYear();
+
+    // Menu mobile acessível
+    const toggle = document.querySelector('.nav-toggle');
+    const menu = document.getElementById('menu');
+    if (toggle && menu) {
+      toggle.addEventListener('click', () => {
+        const expanded = toggle.getAttribute('aria-expanded') === 'true';
+        toggle.setAttribute('aria-expanded', String(!expanded));
+        menu.classList.toggle('aberto');
+      });
+    }
+  </script>
+</body>
+</html>
